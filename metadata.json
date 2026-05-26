@@ -1,0 +1,6 @@
+{
+  "name": "LangChain Playground",
+  "description": "An interactive playground to build, visualize, and execute LangChain LLM chains, sequential workflows, and ReAct reasoning agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
